@@ -1,0 +1,4 @@
+datalier>=2.0.2
+datasets>=2.19        # Hugging Face datasets, used by the import examples
+pillow>=10.0
+numpy>=1.24

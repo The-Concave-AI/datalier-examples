@@ -1,0 +1,11 @@
+.env
+*.key
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+data/
+*.parquet
+*.zip
+*.pcd
+*.mp4
+*.wav
